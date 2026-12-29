@@ -64,3 +64,7 @@ desktop.ini
 *.swp
 *.swo
 *~
+
+# Local environment configuration
+.env.*
+!.env.*.example
