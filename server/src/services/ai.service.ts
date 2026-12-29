@@ -2,7 +2,6 @@ import fs from 'fs';
 import path from 'path';
 import axios from 'axios';
 import { v4 as uuidv4 } from 'uuid';
-import * as mm from 'music-metadata';
 import { config } from '../config';
 import { emitFileProgress, emitFileCompleted, emitFileFailed } from '../socket';
 import { AudioFileStore, ProjectStore } from '../models/store';

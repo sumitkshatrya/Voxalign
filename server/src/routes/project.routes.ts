@@ -33,7 +33,7 @@ router.get('/', (req: AuthRequest, res: Response): void => {
 router.post('/', (req: AuthRequest, res: Response): void => {
   const parsed = projectSchema.safeParse(req.body);
   if (!parsed.success) {
-    res.status(400).json({ error: parsed.error.errors[0].message });
+    res.status(400).json({ error: parsed.error.issues[0].message });
     return;
   }
 
